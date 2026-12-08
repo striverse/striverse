@@ -29,6 +29,7 @@ export default function PublicPage({ eyebrow, title, accent, intro, sections }: 
         <nav className={menuOpen ? "fresh-nav is-open" : "fresh-nav"}>
           <Link href="/" onClick={() => setMenuOpen(false)}>Home</Link>
           <Link href="/about" onClick={() => setMenuOpen(false)}>Ecosystem</Link>
+          <Link href="/presale" onClick={() => setMenuOpen(false)}>Presale</Link>
           <Link href="/tokenomics" onClick={() => setMenuOpen(false)}>STV Token</Link>
           <Link href="/roadmap" onClick={() => setMenuOpen(false)}>Roadmap</Link>
           <Link href="/community" onClick={() => setMenuOpen(false)}>Community</Link>
