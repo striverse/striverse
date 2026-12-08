@@ -1,0 +1,53 @@
+/* STRIVERSE Hybrid Gold Design System — staging branch */
+:root{--sv-bg:#080909;--sv-panel:#101111;--sv-panel-2:#151615;--sv-gold:#d8b45e;--sv-gold-bright:#f2d58f;--sv-text:#f5f1e8;--sv-muted:#aaa69b;--sv-border:rgba(216,180,94,.22);color-scheme:dark}
+html{scroll-behavior:smooth;background:var(--sv-bg)}
+body{background:var(--sv-bg)!important;color:var(--sv-text);font-family:Arial,Helvetica,sans-serif}
+::selection{background:var(--sv-gold);color:#090909}
+::-webkit-scrollbar-track{background:#0b0c0b}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--sv-gold-bright),#8c6728);border-radius:10px}
+a,button{ -webkit-tap-highlight-color:transparent }
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--sv-gold-bright);outline-offset:3px}
+input,textarea,select{accent-color:var(--sv-gold)}
+/* Replace legacy cyan / violet accents with the STRIVERSE gold identity */
+[class*="text-cyan-"],[class*="text-blue-"],[class*="text-violet-"],[class*="text-purple-"]{color:var(--sv-gold-bright)!important}
+[class*="border-cyan-"],[class*="border-blue-"],[class*="border-violet-"],[class*="border-purple-"]{border-color:var(--sv-border)!important}
+button[class*="bg-cyan-"],button[class*="bg-blue-"],button[class*="from-cyan-"],button[class*="from-blue-"],button[class*="from-violet-"],button[class*="from-purple-"]{background:linear-gradient(115deg,#f0d18a,#b88a3e)!important;color:#17120a!important;border:1px solid #f0d18a!important;box-shadow:0 8px 28px rgba(190,145,62,.13)}
+a[class*="bg-cyan-"],a[class*="bg-blue-"],a[class*="from-cyan-"],a[class*="from-blue-"]{background:linear-gradient(115deg,#f0d18a,#b88a3e)!important;color:#17120a!important}
+[class*="bg-cyan-"],[class*="bg-blue-"],[class*="bg-violet-"],[class*="bg-purple-"]{--tw-bg-opacity:.10}
+[class*="shadow-\[0_0_"]{--tw-shadow-color:rgba(190,145,62,.10)!important}
+/* Dark surfaces used by the previous dashboard and admin screens */
+[class~="bg-[#050816]"],[class~="bg-[#030511]"],[class~="bg-[#03040a]"],[class~="bg-[#08101F]"],[class~="bg-[#08101d]"],[class~="bg-[#101827]"]{background-color:#0a0b0a!important}
+[class*="rounded-3xl"][class*="bg-white/"],[class*="rounded-2xl"][class*="bg-white/"]{border-color:var(--sv-border)}
+/* Authentication screens */
+.striverse-auth{min-height:100vh;display:grid;place-items:center;padding:40px 18px;background:radial-gradient(ellipse at 50% 15%,rgba(216,180,94,.13),transparent 42%),#080909;color:var(--sv-text)}
+.striverse-auth-card{width:min(100%,480px);padding:34px;border:1px solid var(--sv-border);border-radius:24px;background:linear-gradient(145deg,rgba(26,25,20,.96),rgba(11,12,11,.98));box-shadow:0 28px 90px rgba(0,0,0,.38),0 0 55px rgba(216,180,94,.06)}
+.striverse-auth-card h1{font:400 clamp(30px,5vw,42px)/1.05 Georgia,serif;letter-spacing:-.04em;color:#f5f1e8}
+.striverse-auth-card input,.striverse-auth-card textarea{width:100%;border:1px solid rgba(216,180,94,.2);border-radius:12px;background:#080909;color:#fff;padding:14px 15px;outline:none}
+.striverse-auth-card input:focus,.striverse-auth-card textarea:focus{border-color:var(--sv-gold)}
+.striverse-auth-card button[type=submit],.striverse-auth-card .sv-auth-primary{width:100%;border-radius:12px;background:linear-gradient(115deg,#f0d18a,#b88a3e);color:#17120a;font-weight:800;padding:15px}
+.striverse-auth-card a,.striverse-auth-card button:not([type=submit]){color:var(--sv-gold-bright)}
+/* Admin console: compact premium operations workspace */
+.striverse-admin{min-height:100vh;background:radial-gradient(ellipse at 80% 0%,rgba(216,180,94,.08),transparent 35%),#090a09;color:#f5f1e8}
+.striverse-admin aside{background:#0c0d0c!important;border-color:var(--sv-border)!important}
+.striverse-admin aside>div:first-child{border-color:var(--sv-border)!important}
+.striverse-admin aside nav a{border-radius:10px}
+.striverse-admin aside nav a[class*="bg-cyan-"]{background:rgba(216,180,94,.12)!important;color:var(--sv-gold-bright)!important;border-color:var(--sv-border)!important}
+.striverse-admin header{background:#10110f!important;border-color:var(--sv-border)!important}
+.striverse-admin main{background:transparent}
+.striverse-admin main [class*="rounded-3xl"],.striverse-admin main [class*="rounded-2xl"]{border-color:var(--sv-border)!important;box-shadow:0 12px 40px rgba(0,0,0,.12)}
+.striverse-admin main table thead{background:#3c301b!important;color:#f5e4bc}
+.striverse-admin main table tbody tr{border-color:var(--sv-border)!important}
+.striverse-admin main table tbody tr:hover{background:rgba(216,180,94,.06)!important}
+.striverse-admin main input,.striverse-admin main select,.striverse-admin main textarea{background:#0b0c0b!important;border-color:var(--sv-border)!important;color:#f5f1e8!important}
+.striverse-admin main button[class*="bg-green-"],.striverse-admin main button[class*="bg-cyan-"],.striverse-admin main button[class*="bg-blue-"],.striverse-admin main button[class*="bg-purple-"]{background:linear-gradient(115deg,#f0d18a,#b88a3e)!important;color:#17120a!important}
+/* Investor dashboard */
+.striverse-dashboard{background:radial-gradient(ellipse at 50% 0%,rgba(216,180,94,.10),transparent 38%),#090a09!important;color:#f5f1e8}
+.striverse-dashboard [class*="border-cyan-"],.striverse-dashboard [class*="border-blue-"]{border-color:var(--sv-border)!important}
+.striverse-dashboard [class*="text-cyan-"],.striverse-dashboard [class*="text-blue-"]{color:var(--sv-gold-bright)!important}
+.striverse-dashboard [class*="bg-cyan-"],.striverse-dashboard [class*="bg-blue-"]{background-color:rgba(216,180,94,.12)!important}
+.striverse-dashboard [class*="bg-[#050816]"],.striverse-dashboard [class*="bg-[#101827]"]{background:#11120f!important}
+.striverse-dashboard input,.striverse-dashboard textarea,.striverse-dashboard select{background:#090a09!important;border-color:var(--sv-border)!important;color:#fff!important}
+.striverse-dashboard button[class*="from-cyan-"],.striverse-dashboard button[class*="bg-cyan-"]{background:linear-gradient(115deg,#f0d18a,#b88a3e)!important;color:#17120a!important}
+/* Shared responsive polish */
+@media(max-width:700px){.striverse-auth-card{padding:25px 20px;border-radius:20px}.striverse-admin main{padding:16px!important}.striverse-admin aside{width:76px!important}.striverse-admin aside>div:first-child{padding:18px 10px!important}.striverse-admin aside nav a{justify-content:center;padding:12px 8px!important}.striverse-admin aside nav a span{display:none}.striverse-admin header{padding:0 14px!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
