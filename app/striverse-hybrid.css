@@ -24,7 +24,7 @@ a[class*="bg-cyan-"],a[class*="bg-blue-"],a[class*="from-cyan-"],a[class*="from-
 .striverse-auth-card h1{font:400 clamp(30px,5vw,42px)/1.05 Georgia,serif;letter-spacing:-.04em;color:#f5f1e8}
 .striverse-auth-card input,.striverse-auth-card textarea{width:100%;border:1px solid rgba(216,180,94,.2);border-radius:12px;background:#080909;color:#fff;padding:14px 15px;outline:none}
 .striverse-auth-card input:focus,.striverse-auth-card textarea:focus{border-color:var(--sv-gold)}
-.striverse-auth-card button[type=submit],.striverse-auth-card .sv-auth-primary{width:100%;border-radius:12px;background:linear-gradient(115deg,#f0d18a,#b88a3e);color:#17120a;font-weight:800;padding:15px}
+.striverse-auth-card form button,.striverse-auth-card button[type=submit],.striverse-auth-card .sv-auth-primary{width:100%;border-radius:12px;background:linear-gradient(115deg,#f0d18a,#b88a3e);color:#17120a;font-weight:800;padding:15px}
 .striverse-auth-card a,.striverse-auth-card button:not([type=submit]){color:var(--sv-gold-bright)}
 /* Admin console: compact premium operations workspace */
 .striverse-admin{min-height:100vh;background:radial-gradient(ellipse at 80% 0%,rgba(216,180,94,.08),transparent 35%),#090a09;color:#f5f1e8}
