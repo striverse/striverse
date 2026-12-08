@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import "./landing-refresh.css";
+import "./striverse-hybrid.css";
 import { Toaster } from "react-hot-toast";
 import ThemeRotator from "@/components/ThemeRotator";
 
@@ -10,7 +11,7 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 
 export const metadata: Metadata = {
   title: "STRIVERSE — Strive. Grow. Belong.",
-  description: "Explore the STRIVERSE digital ecosystem powered by STV.",
+  description: "Explore the STRIVERSE Web3 ecosystem and official STV token information.",
   manifest: "/app-manifest.webmanifest",
   icons: { icon: "/striverse-new-logo.png" },
 };
@@ -18,14 +19,14 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased bg-[#050816] text-white`}>
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased striverse-app-shell`}>
         <ThemeRotator />
         {children}
         <Toaster position="top-right" reverseOrder={false} gutter={10} toastOptions={{
           duration: 3000,
-          style: { background: "#0B1220", color: "#ffffff", border: "1px solid rgba(6,182,212,.25)", borderRadius: "16px", padding: "14px 18px", fontSize: "14px" },
-          success: { iconTheme: { primary: "#06b6d4", secondary: "#ffffff" } },
-          error: { iconTheme: { primary: "#ef4444", secondary: "#ffffff" } },
+          style: { background: "#11120f", color: "#f5f1e8", border: "1px solid rgba(216,180,94,.25)", borderRadius: "14px", padding: "14px 18px", fontSize: "14px" },
+          success: { iconTheme: { primary: "#d8b45e", secondary: "#11120f" } },
+          error: { iconTheme: { primary: "#ef7770", secondary: "#11120f" } },
         }} />
       </body>
     </html>
